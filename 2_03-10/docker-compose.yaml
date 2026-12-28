@@ -21,3 +21,10 @@ services:
     image: spoksir/frontend
     ports:
       - "5001:5001"    
+  nginx:
+    image: nginx:1.31-alpine
+    ports:
+      - "8000:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    restart: unless-stopped  

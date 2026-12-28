@@ -1,0 +1,11 @@
+{
+  "name": "example-app-e2e",
+  "private": true,
+  "description": "Browser tests for the course example app (frontend + backend behind nginx)",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1"
+  }
+}

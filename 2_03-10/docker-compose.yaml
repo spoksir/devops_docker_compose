@@ -3,6 +3,12 @@ services:
     image: spoksir/backend
     ports:
       - "8080:8080"
+    environment:
+      - REDIS_HOST=redis
+
+  redis:
+    image: redis:alpine   
+
   frontend:
     image: spoksir/frontend
     ports:

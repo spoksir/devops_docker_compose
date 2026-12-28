@@ -9,9 +9,12 @@ services:
     restart: unless-stopped
   db:
     image: postgres:18
+    restart: unless-stopped
     environment:
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=postgres
+    volumes:
+      - ./database:/var/lib/postgresql
   redis:
     image: redis:8.12
   frontend:
